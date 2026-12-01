@@ -1,0 +1,133 @@
+District,Lon,Lat
+Bannu,70.6494,32.8836
+Killa Abdullah,66.7434,30.7836
+Hangu,70.8476,33.4119
+Chiniot,72.8685,31.6918
+Lahore,74.333,31.4406
+ICT,73.1201,33.7025
+Charsadda,71.737,34.2746
+Mardan,72.2061,34.3703
+Peshawar,71.5614,33.9512
+Sohbatpur,68.6608,28.4974
+Sherani,69.8151,31.6543
+Duki,68.047,29.0377
+Awaran,65.3766,26.1951
+Barkhan,69.614,29.9948
+Chagai,63.4002,28.7687
+Derabugti,69.1793,29.0873
+Kohlu,68.9608,29.6702
+Gawadar,63.1916,25.4036
+Harnai,67.8367,30.1004
+Jaffarabad,68.128,28.2574
+Jhalmagsi,67.5318,28.4556
+Kachhi,67.5026,29.3284
+Kalat,66.5423,28.9011
+Kech,63.1001,26.04
+Kharan,65.5724,28.7373
+Loralai,68.6441,30.3718
+Khuzdar,66.6208,27.2577
+Killa Saifullah,68.2438,30.9914
+Lasbela,66.4823,25.6748
+Mastung,66.6966,29.7304
+Musakhel,69.9134,30.8957
+Nasirabad,68.1328,28.6125
+Nushki,65.9144,29.4189
+Panjgur,64.1245,26.8227
+Pishin,67.1761,30.6766
+Quetta,66.9055,30.1517
+Sibi,67.9589,29.7776
+Washuk,64.3853,27.799
+Zhob,69.027,31.3131
+Ziarat,67.7878,30.4179
+Bhakkar,71.4686,31.6809
+Abbottabad,73.1992,34.0366
+Batagram,73.1195,34.796
+Nowshera,72.0201,33.9285
+Buner,72.5169,34.471
+Chitral,72.2878,36.16
+Gujrat,74.0817,32.7437
+Dera Ismail Khan,70.7615,31.9243
+Haripur,72.8844,34.0232
+Karak,71.1075,33.1524
+Kohat,71.5415,33.4768
+Upper Kohistan,73.1997,35.2775
+Lakki Marwat,70.8097,32.6436
+Lower Dir,71.9384,34.8401
+Malakand Protected Area,71.9688,34.5552
+Mandibahaudin,73.4307,32.3937
+Mansehra,73.4213,34.6863
+Shangla,72.6865,34.841
+Swabi,72.5408,34.1694
+Hafizabad,73.5121,32.0303
+Swat,72.4418,35.1202
+Tank,70.428,32.2612
+Torghar,72.8052,34.5421
+Khushab,72.1068,32.2754
+Upper Dir,72.0707,35.2624
+Attock,72.4346,33.624
+Jhang,72.1778,31.1482
+Bahawalnagar,73.0326,29.703
+Bahawalpur,71.8753,29.0631
+Shikarpur,68.6558,28.005
+Chakwal,72.5432,32.8683
+Dera Ghazi Khan,70.4666,30.4219
+Faisalabad,73.1157,31.2215
+Gujranwala,74.1651,32.1666
+Jehlum,73.2418,32.8299
+Kasur,74.1813,31.0779
+Khanewal,71.9811,30.3588
+Layyah,71.2833,30.9498
+Lodhran,71.6698,29.6969
+Mianwali,71.5572,32.6966
+Multan,71.4111,29.9528
+Muzaffargarh,71.0752,30.0379
+Nankana Sahib,73.6683,31.412
+Narowal,74.933,32.1634
+Okara,73.6791,30.7205
+Pakpatan,73.2087,30.269
+Rahim Yar Khan,70.5218,28.4126
+Rajanpur,69.9721,29.2114
+Rawalpindi,73.1473,33.5693
+Sahiwal,72.9213,30.5421
+Sargodha,72.7884,32.1007
+Sheikhupura,74.1107,31.7485
+Sialkot,74.5559,32.4214
+Tobatek Singh,72.5648,30.8887
+Vehari,72.4542,30.0243
+Badin,68.8718,24.7747
+Dadu,67.5788,26.8537
+Ghotki,69.6708,28.0715
+Hyderabad,68.4308,25.3191
+Jacobabad,68.4815,28.2105
+Mirpur Khas,69.187,25.3787
+Jamshoro,67.8832,25.7386
+Kambar Shahdad Kot,67.7047,27.6344
+Karachi,67.1743,25.1269
+Kashmore,69.3889,28.2876
+Khairpur,68.9749,26.9659
+Larkana,68.1948,27.5161
+Matiari,68.4516,25.7853
+Naushahro,68.1215,26.8568
+Sanghar,69.2521,25.9074
+Shaheed Benazirabad,68.3796,26.3129
+Sukkur,69.1251,27.5678
+Tando Allahyar,68.7735,25.4724
+Tando Muhammad Khan,68.5372,25.0357
+Tharparkar,70.1587,24.7923
+Thatta,67.8285,24.7569
+Sujawal,68.0541,24.3132
+Umer Kot,69.777,25.434
+Bajaur,71.55,34.82
+Kurram,70.1,33.9
+Khyber,71.1,34.18
+Kolai Palas Kohistan,73.1,35.2
+Lower Kohistan,73.28,35.0
+Lower Chitral,71.84,35.85
+Mohmand,71.14,34.46
+North Waziristan,70.08,33.0
+Orakzai,70.92,33.65
+South Waziristan,69.84,32.35
+Upper Chitral,72.4,36.4
+Mirpur,69.01,25.52
+Surab,66.29,28.49
+Chaman,66.46,30.92
